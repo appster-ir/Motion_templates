@@ -1,17 +1,19 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-14",
+  "version": 3,
+  "updated_at": "2026-12-14",
   "templates": [
     {
       "id": "app_showcase_3d",
-      "name": "شوکیس سه‌بعدی اپلیکیشن",
+      "title": "شوکیس سه‌بعدی اپلیکیشن",
+      "subtitle": "معرفی نرم‌افزار با گوشی سه‌بعدی، قفل‌شکن ویژگی‌ها و تایپ زنده کامنت",
       "category": "معرفی اپلیکیشن",
-      "description": "نسخه ۲ (بدون زوم و بریدگی) — ۲۴ ثانیه سه‌بعدی با ۳ اسکرین‌شات گوشی و تایپ زنده کامنت",
       "duration": 24,
-      "isPremium": true,
-      "accent": "#B4FF3C",
-      "filePath": "templates/app_showcase_3d.enc",
-      "version": 2
+      "is_premium": true,
+      "version": 3,
+      "badge": "نسخه ۳ • سه‌بعدی",
+      "accent_hex": "#B4FF3C",
+      "bg_hex": "#0E1C52",
+      "file": "templates/app_showcase_3d.enc"
     }
   ]
 }
