@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-14",
+  "templates": [
+    {
+      "id": "app_showcase_3d",
+      "name": "شوکیس سه‌بعدی اپلیکیشن",
+      "category": "معرفی اپلیکیشن",
+      "description": "نسخه ۲ (بدون زوم و بریدگی) — ۲۴ ثانیه سه‌بعدی با ۳ اسکرین‌شات گوشی و تایپ زنده کامنت",
+      "duration": 24,
+      "isPremium": true,
+      "accent": "#B4FF3C",
+      "filePath": "templates/app_showcase_3d.enc",
+      "version": 2
+    }
+  ]
+}
