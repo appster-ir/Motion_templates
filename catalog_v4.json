@@ -1,0 +1,58 @@
+{
+  "version": 4,
+  "updated_at": "2026-12-14",
+  "templates": [
+    {
+      "id": "app_showcase_3d",
+      "title": "شوکیس سه‌بعدی اپلیکیشن",
+      "subtitle": "معرفی نرم‌افزار با گوشی سه‌بعدی بدون ناچ، قفل‌شکن ویژگی‌ها و تایپ زنده کامنت",
+      "category": "معرفی اپلیکیشن",
+      "duration": 24,
+      "is_premium": true,
+      "version": 4,
+      "badge": "نسخه ۴ • سه‌بعدی",
+      "accent_hex": "#7CC4FF",
+      "bg_hex": "#1B284D",
+      "file": "templates/app_showcase_3d.enc"
+    },
+    {
+      "id": "product_flash_sale",
+      "title": "فروش ویژه و تخفیف محصول",
+      "subtitle": "مناسب آنلاین‌شاپ‌ها؛ مهر درصد تخفیف، زوم محصول، خط خوردن قیمت قبلی و ثبت سفارش",
+      "category": "فروشگاهی",
+      "duration": 18,
+      "is_premium": true,
+      "version": 4,
+      "badge": "جدید • فروشگاهی",
+      "accent_hex": "#F6C453",
+      "bg_hex": "#2C1E0C",
+      "file": "templates/product_flash_sale.enc"
+    },
+    {
+      "id": "portfolio_services",
+      "title": "معرفی خدمات و نمونه‌کار",
+      "subtitle": "مخصوص فریلنسرها و آژانس‌ها؛ گرید بنتو خدمات، شمارنده زنده آمار و نمایش نمونه‌کار",
+      "category": "خدمات و برند",
+      "duration": 20,
+      "is_premium": true,
+      "version": 4,
+      "badge": "جدید • برندینگ",
+      "accent_hex": "#A78BFA",
+      "bg_hex": "#233158",
+      "file": "templates/portfolio_services.enc"
+    },
+    {
+      "id": "edu_tips_reels",
+      "title": "ریلز آموزشی و نکات ذخیره-محور",
+      "subtitle": "مناسب رشد پیج؛ نوار پیشرفت ۳ مرحله‌ای، ۳ نکته شماره‌دار و کارت ذخیره پست",
+      "category": "آموزشی",
+      "duration": 20,
+      "is_premium": true,
+      "version": 4,
+      "badge": "جدید • وایرال",
+      "accent_hex": "#38BDF8",
+      "bg_hex": "#102B47",
+      "file": "templates/edu_tips_reels.enc"
+    }
+  ]
+}
