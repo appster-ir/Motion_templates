@@ -1,18 +1,18 @@
 {
-  "version": 4,
+  "version": 5,
   "updated_at": "2026-12-14",
   "templates": [
     {
       "id": "app_showcase_3d",
-      "title": "شوکیس سه‌بعدی اپلیکیشن",
-      "subtitle": "معرفی نرم‌افزار با گوشی سه‌بعدی بدون ناچ، قفل‌شکن ویژگی‌ها و تایپ زنده کامنت",
+      "title": "شوکیس استودیویی اپلیکیشن",
+      "subtitle": "معرفی نرم‌افزار بدون ناچ و بدون تکه‌تکه شدن، قفل‌شکن ویژگی‌ها و تایپ زنده کامنت",
       "category": "معرفی اپلیکیشن",
       "duration": 24,
       "is_premium": true,
-      "version": 4,
-      "badge": "نسخه ۴ • سه‌بعدی",
-      "accent_hex": "#7CC4FF",
-      "bg_hex": "#1B284D",
+      "version": 5,
+      "badge": "نسخه ۵ • روان",
+      "accent_hex": "#A855F7",
+      "bg_hex": "#FFF2C6",
       "file": "templates/app_showcase_3d.enc"
     },
     {
@@ -22,10 +22,10 @@
       "category": "فروشگاهی",
       "duration": 18,
       "is_premium": true,
-      "version": 4,
-      "badge": "جدید • فروشگاهی",
-      "accent_hex": "#F6C453",
-      "bg_hex": "#2C1E0C",
+      "version": 5,
+      "badge": "نسخه ۵ • فروشگاهی",
+      "accent_hex": "#EC4899",
+      "bg_hex": "#FFD9DF",
       "file": "templates/product_flash_sale.enc"
     },
     {
@@ -35,10 +35,10 @@
       "category": "خدمات و برند",
       "duration": 20,
       "is_premium": true,
-      "version": 4,
-      "badge": "جدید • برندینگ",
-      "accent_hex": "#A78BFA",
-      "bg_hex": "#233158",
+      "version": 5,
+      "badge": "نسخه ۵ • برندینگ",
+      "accent_hex": "#8B5CF6",
+      "bg_hex": "#E3DCFF",
       "file": "templates/portfolio_services.enc"
     },
     {
@@ -48,10 +48,10 @@
       "category": "آموزشی",
       "duration": 20,
       "is_premium": true,
-      "version": 4,
-      "badge": "جدید • وایرال",
-      "accent_hex": "#38BDF8",
-      "bg_hex": "#102B47",
+      "version": 5,
+      "badge": "نسخه ۵ • وایرال",
+      "accent_hex": "#10B981",
+      "bg_hex": "#D3F6EE",
       "file": "templates/edu_tips_reels.enc"
     }
   ]
